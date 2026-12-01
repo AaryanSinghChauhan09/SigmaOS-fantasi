@@ -9,7 +9,7 @@
   "Setting up %1…": "ماڈل %1 سیٹ اپ ہو رہا ہے…",
   "%1 is set up but not running": "ماڈل %1 سیٹ اپ ہے لیکن چل نہیں رہا",
   "%1 needs the memory %2 is using": "ماڈل %1 کو وہ میموری درکار ہے جو %2 استعمال کر رہا ہے",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "تصویریں بنانے کے لیے Fantasi کو Omarchy کے مقامی ماڈلز چاہییں، جو انسٹال نہیں ہیں۔",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "تصویریں بنانے کے لیے Fantasi کو SigmaOS کے مقامی ماڈلز چاہییں، جو انسٹال نہیں ہیں۔",
   "Cancel": "منسوخ کریں",
   "Generate": "تصویر بنائیں",
   "Start %1": "ماڈل %1 شروع کریں",
@@ -121,8 +121,8 @@
   "Ready": "تیار",
   "Try again": "دوبارہ کوشش کریں",
   "Sorry, no model fits this machine yet": "معذرت، اس مشین کے لیے ابھی کوئی ماڈل موزوں نہیں",
-  "Fantasi needs Omarchy's local models": "Fantasi کو Omarchy کے مقامی ماڈلز درکار ہیں",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi نے ہر جگہ ڈھونڈا، صوفے کے کشنوں کے نیچے بھی، لیکن Omarchy کا کوئی بھی تصویری ماڈل اس ہارڈویئر پر نہیں چلتا۔ نئے ماڈل اپڈیٹس کے ساتھ آتے ہیں، اس لیے تب تک کینوس ذرا اونگھ رہا ہے۔",
+  "Fantasi needs SigmaOS's local models": "Fantasi کو SigmaOS کے مقامی ماڈلز درکار ہیں",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi نے ہر جگہ ڈھونڈا، صوفے کے کشنوں کے نیچے بھی، لیکن SigmaOS کا کوئی بھی تصویری ماڈل اس ہارڈویئر پر نہیں چلتا۔ نئے ماڈل اپڈیٹس کے ساتھ آتے ہیں، اس لیے تب تک کینوس ذرا اونگھ رہا ہے۔",
   "about %Ln minutes left": {
     "one": "تقریباً %Ln منٹ باقی",
     "other": "تقریباً %Ln منٹ باقی"

@@ -9,7 +9,7 @@
   "Setting up %1…": "Ställer in %1…",
   "%1 is set up but not running": "%1 är installerad men körs inte",
   "%1 needs the memory %2 is using": "%1 behöver minnet som %2 använder",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi skapar bilder med Omarchys lokala modeller, som inte är installerade.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi skapar bilder med SigmaOSs lokala modeller, som inte är installerade.",
   "Cancel": "Avbryt",
   "Generate": "Skapa bild",
   "Start %1": "Starta %1",
@@ -121,8 +121,8 @@
   "Ready": "Redo",
   "Try again": "Försök igen",
   "Sorry, no model fits this machine yet": "Tyvärr passar ingen modell den här datorn än",
-  "Fantasi needs Omarchy's local models": "Fantasi behöver Omarchys lokala modeller",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi har letat överallt, till och med under soffkuddarna, men ingen av Omarchys bildmodeller körs på den här hårdvaran. Nya kommer med uppdateringar, så tills dess tar duken en tupplur.",
+  "Fantasi needs SigmaOS's local models": "Fantasi behöver SigmaOSs lokala modeller",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi har letat överallt, till och med under soffkuddarna, men ingen av SigmaOSs bildmodeller körs på den här hårdvaran. Nya kommer med uppdateringar, så tills dess tar duken en tupplur.",
   "about %Ln minutes left": {
     "one": "ungefär %Ln minut kvar",
     "other": "ungefär %Ln minuter kvar"

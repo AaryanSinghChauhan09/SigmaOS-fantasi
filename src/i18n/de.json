@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 wird eingerichtet…",
   "%1 is set up but not running": "%1 ist eingerichtet, läuft aber nicht",
   "%1 needs the memory %2 is using": "%1 braucht den Speicher, den %2 belegt",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi erstellt Bilder mit den lokalen Modellen von Omarchy, die nicht installiert sind.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi erstellt Bilder mit den lokalen Modellen von SigmaOS, die nicht installiert sind.",
   "Cancel": "Abbrechen",
   "Generate": "Bild erstellen",
   "Start %1": "%1 starten",
@@ -121,8 +121,8 @@
   "Ready": "Bereit",
   "Try again": "Erneut versuchen",
   "Sorry, no model fits this machine yet": "Leider passt noch kein Modell zu diesem Rechner",
-  "Fantasi needs Omarchy's local models": "Fantasi braucht die lokalen Modelle von Omarchy",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi hat überall gesucht, sogar unter den Sofakissen, aber keines der Bildmodelle von Omarchy läuft auf dieser Hardware. Neue kommen mit Updates – bis dahin hält die Leinwand ein Nickerchen.",
+  "Fantasi needs SigmaOS's local models": "Fantasi braucht die lokalen Modelle von SigmaOS",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi hat überall gesucht, sogar unter den Sofakissen, aber keines der Bildmodelle von SigmaOS läuft auf dieser Hardware. Neue kommen mit Updates – bis dahin hält die Leinwand ein Nickerchen.",
   "about %Ln minutes left": {
     "one": "noch etwa %Ln Minute",
     "other": "noch etwa %Ln Minuten"

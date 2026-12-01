@@ -373,7 +373,7 @@ private slots:
         QCOMPARE(models.modelId(), QString("z"));
     }
 
-    void theEngineIsOmarchyModelsOnThePath() {
+    void theEngineIsSigmaOSModelsOnThePath() {
         QTemporaryDir dir;
         const QString state = dir.path() + "/state";
         QDir().mkpath(state);
@@ -383,8 +383,8 @@ private slots:
         write(state + "/status.json", QJsonDocument(QJsonObject{{"models", QJsonObject{
             {"k", QJsonObject{{"kind", "image"}, {"name", "K"}, {"unit", "inactive"}}},
             {"z", QJsonObject{{"kind", "image"}, {"name", "Z"}, {"unit", "active"}, {"endpoint", "http://127.0.0.1:1/v1"}}}}}}).toJson());
-        // An omarchy-models that notes what it's asked to do.
-        const QString command = dir.path() + "/bin/omarchy-models";
+        // An sigmaos-models that notes what it's asked to do.
+        const QString command = dir.path() + "/bin/sigmaos-models";
         write(command, "#!/bin/bash\necho \"$@\" >> '" + dir.path().toUtf8() + "/asked'\n");
         QFile::setPermissions(command, QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
         const QByteArray path = qgetenv("PATH");
@@ -465,19 +465,19 @@ private slots:
         QCOMPARE(request.value("prompt").toString(), QString("a calm lake"));
     }
 
-    void logoIsTheVendorsMarkFromOmarchy() {
+    void logoIsTheVendorsMarkFromSigmaOS() {
         QTemporaryDir dir;
         const QString assets = dir.path() + "/shell/plugins/agents/assets/";
         QDir().mkpath(assets);
         for (const char *name : {"bfl.svg", "bfl-light.svg", "alibaba.svg", "local.svg"})
             write(assets + name, "<svg/>");
-        qputenv("OMARCHY_PATH", dir.path().toUtf8());
+        qputenv("SIGMAOS_PATH", dir.path().toUtf8());
         QCOMPARE(Models::logo("bfl", true), QUrl::fromLocalFile(assets + "bfl-light.svg").toString());
         // No dark version: the mark itself; no mark: the local model's.
         QCOMPARE(Models::logo("alibaba", true), QUrl::fromLocalFile(assets + "alibaba.svg").toString());
         QCOMPARE(Models::logo("stability", false), QUrl::fromLocalFile(assets + "local.svg").toString());
         QCOMPARE(Models::logo("../bfl", false), QUrl::fromLocalFile(assets + "local.svg").toString());
-        qunsetenv("OMARCHY_PATH");
+        qunsetenv("SIGMAOS_PATH");
         QCOMPARE(Models::logo("bfl", false), QString());
     }
 
@@ -1481,12 +1481,12 @@ private slots:
     }
 
     void translatorSeesAFirstPick() {
-        // Before the first pick there is no ~/.config/omarchy to watch.
+        // Before the first pick there is no ~/.config/sigmaos to watch.
         QTemporaryDir dir;
         QVERIFY(write(dir.path() + "/da.json", R"({"Save": "Gem"})"));
-        Translator translator(dir.path() + "/omarchy/language", dir.path());
-        QVERIFY(QDir(dir.path()).mkpath("omarchy"));
-        QVERIFY(write(dir.path() + "/omarchy/language", "da\n"));
+        Translator translator(dir.path() + "/sigmaos/language", dir.path());
+        QVERIFY(QDir(dir.path()).mkpath("sigmaos"));
+        QVERIFY(write(dir.path() + "/sigmaos/language", "da\n"));
         QTRY_COMPARE(translator.translate("Main", "Save"), QString("Gem"));
     }
 

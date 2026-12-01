@@ -9,7 +9,7 @@
   "Setting up %1…": "Sine-set up ang %1…",
   "%1 is set up but not running": "Naka-set up ang %1 pero hindi tumatakbo",
   "%1 needs the memory %2 is using": "Kailangan ng %1 ang memoryang ginagamit ng %2",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Gumagawa ang Fantasi ng mga larawan gamit ang mga lokal na model ng Omarchy, na hindi pa naka-install.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Gumagawa ang Fantasi ng mga larawan gamit ang mga lokal na model ng SigmaOS, na hindi pa naka-install.",
   "Cancel": "Kanselahin",
   "Generate": "Gumawa",
   "Start %1": "Simulan ang %1",
@@ -121,8 +121,8 @@
   "Ready": "Handa na",
   "Try again": "Subukan ulit",
   "Sorry, no model fits this machine yet": "Paumanhin, wala pang model na kakasya sa makinang ito",
-  "Fantasi needs Omarchy's local models": "Kailangan ng Fantasi ang mga lokal na model ng Omarchy",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Hinanap ng Fantasi kahit saan, pati sa ilalim ng mga unan ng sofa, pero walang image model ng Omarchy na tumatakbo sa hardware na ito. Dumarating ang mga bago kasama ng mga update, kaya umiidlip muna ang canvas hanggang doon.",
+  "Fantasi needs SigmaOS's local models": "Kailangan ng Fantasi ang mga lokal na model ng SigmaOS",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Hinanap ng Fantasi kahit saan, pati sa ilalim ng mga unan ng sofa, pero walang image model ng SigmaOS na tumatakbo sa hardware na ito. Dumarating ang mga bago kasama ng mga update, kaya umiidlip muna ang canvas hanggang doon.",
   "about %Ln minutes left": {
     "one": "mga %Ln minuto pa",
     "other": "mga %Ln minuto pa"

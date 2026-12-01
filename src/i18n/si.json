@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 සකසමින්…",
   "%1 is set up but not running": "%1 සකසා ඇත, නමුත් ධාවනය නොවේ",
   "%1 needs the memory %2 is using": "%2 භාවිත කරන මතකය %1 ට අවශ්‍යයි",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi, Omarchy හි ස්ථානීය මාදිලි සමඟ රූප සාදයි, ඒවා ස්ථාපනය කර නැත.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi, SigmaOS හි ස්ථානීය මාදිලි සමඟ රූප සාදයි, ඒවා ස්ථාපනය කර නැත.",
   "Cancel": "අවලංගු කරන්න",
   "Generate": "රූපය සාදන්න",
   "Start %1": "%1 ආරම්භ කරන්න",
@@ -121,8 +121,8 @@
   "Ready": "සූදානම්",
   "Try again": "නැවත උත්සාහ කරන්න",
   "Sorry, no model fits this machine yet": "කණගාටුයි, මෙම යන්ත්‍රයට ගැළපෙන මාදිලියක් තවම නැත",
-  "Fantasi needs Omarchy's local models": "Fantasi ට Omarchy හි දේශීය මාදිලි අවශ්‍යයි",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi සෝෆා කුෂන් යටත් ඇතුළුව සෑම තැනකම සෙව්වා, නමුත් Omarchy හි කිසිදු රූප මාදිලියක් මෙම දෘඩාංගයේ ක්‍රියා නොකරයි. අලුත් ඒවා යාවත්කාලීන සමඟ එයි, ඒ නිසා එතෙක් කැන්වසය පොඩි නින්දක.",
+  "Fantasi needs SigmaOS's local models": "Fantasi ට SigmaOS හි දේශීය මාදිලි අවශ්‍යයි",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi සෝෆා කුෂන් යටත් ඇතුළුව සෑම තැනකම සෙව්වා, නමුත් SigmaOS හි කිසිදු රූප මාදිලියක් මෙම දෘඩාංගයේ ක්‍රියා නොකරයි. අලුත් ඒවා යාවත්කාලීන සමඟ එයි, ඒ නිසා එතෙක් කැන්වසය පොඩි නින්දක.",
   "about %Ln minutes left": {
     "one": "විනාඩි %Ln ක් පමණ ඉතිරියි",
     "other": "විනාඩි %Ln ක් පමණ ඉතිරියි"

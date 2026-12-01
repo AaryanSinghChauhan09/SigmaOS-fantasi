@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 সেট আপ হচ্ছে…",
   "%1 is set up but not running": "%1 সেট আপ করা আছে, কিন্তু চলছে না",
   "%1 needs the memory %2 is using": "%2 যে মেমরি ব্যবহার করছে, %1-এর সেটি দরকার",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi, Omarchy-র লোকাল মডেল দিয়ে ছবি তৈরি করে, যেগুলো ইনস্টল করা নেই।",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi, SigmaOS-র লোকাল মডেল দিয়ে ছবি তৈরি করে, যেগুলো ইনস্টল করা নেই।",
   "Cancel": "বাতিল",
   "Generate": "ছবি তৈরি করুন",
   "Start %1": "%1 চালু করুন",
@@ -121,8 +121,8 @@
   "Ready": "প্রস্তুত",
   "Try again": "আবার চেষ্টা করুন",
   "Sorry, no model fits this machine yet": "দুঃখিত, এই মেশিনে চলার মতো কোনো মডেল এখনও নেই",
-  "Fantasi needs Omarchy's local models": "Fantasi-এর Omarchy-র লোকাল মডেল দরকার",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi সব জায়গায় খুঁজেছে, এমনকি সোফার কুশনের নিচেও, কিন্তু Omarchy-র কোনো ছবির মডেল এই হার্ডওয়্যারে চলে না। নতুন মডেল আসে আপডেটের সঙ্গে, তাই ততক্ষণ ক্যানভাস একটু ঘুমিয়ে নিচ্ছে।",
+  "Fantasi needs SigmaOS's local models": "Fantasi-এর SigmaOS-র লোকাল মডেল দরকার",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi সব জায়গায় খুঁজেছে, এমনকি সোফার কুশনের নিচেও, কিন্তু SigmaOS-র কোনো ছবির মডেল এই হার্ডওয়্যারে চলে না। নতুন মডেল আসে আপডেটের সঙ্গে, তাই ততক্ষণ ক্যানভাস একটু ঘুমিয়ে নিচ্ছে।",
   "about %Ln minutes left": {
     "one": "প্রায় %Ln মিনিট বাকি",
     "other": "প্রায় %Ln মিনিট বাকি"

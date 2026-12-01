@@ -9,7 +9,7 @@
   "Setting up %1…": "Set upp %1…",
   "%1 is set up but not running": "%1 er uppsett en keyrir ekki",
   "%1 needs the memory %2 is using": "%1 þarf minnið sem %2 notar",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi býr til myndir með staðbundnum líkönum Omarchy, sem eru ekki uppsett.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi býr til myndir með staðbundnum líkönum SigmaOS, sem eru ekki uppsett.",
   "Cancel": "Hætta við",
   "Generate": "Búa til mynd",
   "Start %1": "Ræsa %1",
@@ -121,8 +121,8 @@
   "Ready": "Tilbúið",
   "Try again": "Reyna aftur",
   "Sorry, no model fits this machine yet": "Því miður hentar ekkert líkan þessari tölvu enn",
-  "Fantasi needs Omarchy's local models": "Fantasi þarf staðbundin líkön Omarchy",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi leitaði alls staðar, meira að segja undir sófapúðunum, en ekkert af myndlíkönum Omarchy keyrir á þessum vélbúnaði. Ný koma með uppfærslum, svo þangað til fær striginn sér blund.",
+  "Fantasi needs SigmaOS's local models": "Fantasi þarf staðbundin líkön SigmaOS",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi leitaði alls staðar, meira að segja undir sófapúðunum, en ekkert af myndlíkönum SigmaOS keyrir á þessum vélbúnaði. Ný koma með uppfærslum, svo þangað til fær striginn sér blund.",
   "about %Ln minutes left": {
     "one": "um %Ln mínúta eftir",
     "other": "um %Ln mínútur eftir"

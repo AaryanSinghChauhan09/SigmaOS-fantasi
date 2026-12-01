@@ -9,7 +9,7 @@
   "Setting up %1…": "กำลังตั้งค่า %1…",
   "%1 is set up but not running": "ตั้งค่า %1 แล้ว แต่ยังไม่ได้ทำงาน",
   "%1 needs the memory %2 is using": "%1 ต้องใช้หน่วยความจำที่ %2 ใช้อยู่",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi สร้างภาพด้วยโมเดลในเครื่องของ Omarchy ซึ่งยังไม่ได้ติดตั้ง",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi สร้างภาพด้วยโมเดลในเครื่องของ SigmaOS ซึ่งยังไม่ได้ติดตั้ง",
   "Cancel": "ยกเลิก",
   "Generate": "สร้างภาพ",
   "Start %1": "เริ่ม %1",
@@ -121,8 +121,8 @@
   "Ready": "พร้อม",
   "Try again": "ลองอีกครั้ง",
   "Sorry, no model fits this machine yet": "ขออภัย ยังไม่มีโมเดลที่ใช้กับเครื่องนี้ได้",
-  "Fantasi needs Omarchy's local models": "Fantasi ต้องใช้โมเดลภายในเครื่องของ Omarchy",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi ค้นหาทุกที่แล้ว แม้แต่ใต้เบาะโซฟา แต่ไม่มีโมเดลภาพของ Omarchy ตัวไหนทำงานบนฮาร์ดแวร์นี้ได้ โมเดลใหม่จะมากับการอัปเดต ระหว่างนี้ผืนผ้าใบขอพักงีบไปก่อน",
+  "Fantasi needs SigmaOS's local models": "Fantasi ต้องใช้โมเดลภายในเครื่องของ SigmaOS",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi ค้นหาทุกที่แล้ว แม้แต่ใต้เบาะโซฟา แต่ไม่มีโมเดลภาพของ SigmaOS ตัวไหนทำงานบนฮาร์ดแวร์นี้ได้ โมเดลใหม่จะมากับการอัปเดต ระหว่างนี้ผืนผ้าใบขอพักงีบไปก่อน",
   "about %Ln minutes left": {
     "other": "เหลืออีกประมาณ %Ln นาที"
   }

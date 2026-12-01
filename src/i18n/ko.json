@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 설정하는 중…",
   "%1 is set up but not running": "%1: 설정되었지만 실행 중이 아님",
   "%1 needs the memory %2 is using": "%1 실행에는 %2에서 사용 중인 메모리가 필요합니다",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi는 Omarchy의 로컬 모델로 이미지를 만드는데, 이 모델이 설치되어 있지 않습니다.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi는 SigmaOS의 로컬 모델로 이미지를 만드는데, 이 모델이 설치되어 있지 않습니다.",
   "Cancel": "취소",
   "Generate": "만들기",
   "Start %1": "%1 시작",
@@ -121,8 +121,8 @@
   "Ready": "준비됨",
   "Try again": "다시 시도",
   "Sorry, no model fits this machine yet": "아쉽지만 이 컴퓨터에 맞는 모델이 아직 없습니다",
-  "Fantasi needs Omarchy's local models": "Fantasi에는 Omarchy의 로컬 모델이 필요합니다",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi가 소파 쿠션 밑까지 샅샅이 찾아봤지만, 이 하드웨어에서 실행되는 Omarchy 이미지 모델은 없습니다. 새 모델은 업데이트로 찾아오니, 그때까지 캔버스는 잠시 낮잠을 잡니다.",
+  "Fantasi needs SigmaOS's local models": "Fantasi에는 SigmaOS의 로컬 모델이 필요합니다",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi가 소파 쿠션 밑까지 샅샅이 찾아봤지만, 이 하드웨어에서 실행되는 SigmaOS 이미지 모델은 없습니다. 새 모델은 업데이트로 찾아오니, 그때까지 캔버스는 잠시 낮잠을 잡니다.",
   "about %Ln minutes left": {
     "other": "약 %Ln분 남음"
   }

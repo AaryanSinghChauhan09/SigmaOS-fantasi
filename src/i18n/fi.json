@@ -9,7 +9,7 @@
   "Setting up %1…": "Otetaan %1 käyttöön…",
   "%1 is set up but not running": "%1 on asennettu, mutta se ei ole käynnissä",
   "%1 needs the memory %2 is using": "%1 tarvitsee muistin, jota %2 käyttää",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi tekee kuvia Omarchyn paikallisilla malleilla, joita ei ole asennettu.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi tekee kuvia SigmaOSn paikallisilla malleilla, joita ei ole asennettu.",
   "Cancel": "Peruuta",
   "Generate": "Tee kuva",
   "Start %1": "Käynnistä %1",
@@ -121,8 +121,8 @@
   "Ready": "Valmis",
   "Try again": "Yritä uudelleen",
   "Sorry, no model fits this machine yet": "Valitettavasti tälle koneelle ei vielä löydy mallia",
-  "Fantasi needs Omarchy's local models": "Fantasi tarvitsee Omarchyn paikalliset mallit",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi etsi kaikkialta, jopa sohvatyynyjen alta, mutta mikään Omarchyn kuvamalleista ei toimi tällä laitteistolla. Uusia tulee päivitysten mukana, joten siihen asti kangas ottaa nokoset.",
+  "Fantasi needs SigmaOS's local models": "Fantasi tarvitsee SigmaOSn paikalliset mallit",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi etsi kaikkialta, jopa sohvatyynyjen alta, mutta mikään SigmaOSn kuvamalleista ei toimi tällä laitteistolla. Uusia tulee päivitysten mukana, joten siihen asti kangas ottaa nokoset.",
   "about %Ln minutes left": {
     "one": "noin %Ln minuutti jäljellä",
     "other": "noin %Ln minuuttia jäljellä"

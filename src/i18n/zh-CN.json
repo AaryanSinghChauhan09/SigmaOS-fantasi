@@ -9,7 +9,7 @@
   "Setting up %1…": "正在设置 %1…",
   "%1 is set up but not running": "%1 已设置但未运行",
   "%1 needs the memory %2 is using": "%1 需要 %2 正在使用的内存",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi 使用 Omarchy 的本地模型生成图片，但这些模型尚未安装。",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi 使用 SigmaOS 的本地模型生成图片，但这些模型尚未安装。",
   "Cancel": "取消",
   "Generate": "生成",
   "Start %1": "启动 %1",
@@ -121,8 +121,8 @@
   "Ready": "就绪",
   "Try again": "重试",
   "Sorry, no model fits this machine yet": "抱歉，暂时没有适合这台电脑的模型",
-  "Fantasi needs Omarchy's local models": "Fantasi 需要 Omarchy 的本地模型",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi 到处都找遍了，连沙发垫底下都翻过了，可 Omarchy 的图像模型没有一个能在这台硬件上运行。新模型会随更新到来，在那之前，画布先打个盹。",
+  "Fantasi needs SigmaOS's local models": "Fantasi 需要 SigmaOS 的本地模型",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi 到处都找遍了，连沙发垫底下都翻过了，可 SigmaOS 的图像模型没有一个能在这台硬件上运行。新模型会随更新到来，在那之前，画布先打个盹。",
   "about %Ln minutes left": {
     "other": "大约还剩 %Ln 分钟"
   }

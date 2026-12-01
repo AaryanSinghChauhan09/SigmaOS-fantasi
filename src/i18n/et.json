@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 seadistatakse…",
   "%1 is set up but not running": "%1 on seadistatud, kuid ei tööta",
   "%1 needs the memory %2 is using": "%1 vajab mälu, mida %2 kasutab",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi teeb pilte Omarchy kohalike mudelitega, mis pole paigaldatud.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi teeb pilte SigmaOS kohalike mudelitega, mis pole paigaldatud.",
   "Cancel": "Loobu",
   "Generate": "Tee pilt",
   "Start %1": "Käivita %1",
@@ -121,8 +121,8 @@
   "Ready": "Valmis",
   "Try again": "Proovi uuesti",
   "Sorry, no model fits this machine yet": "Kahjuks ei sobi sellele arvutile veel ükski mudel",
-  "Fantasi needs Omarchy's local models": "Fantasi vajab Omarchy kohalikke mudeleid",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi otsis igalt poolt, isegi diivanipatjade alt, aga ükski Omarchy pildimudel sellel riistvaral ei tööta. Uued tulevad koos uuendustega, nii et seniks teeb lõuend lõunauinakut.",
+  "Fantasi needs SigmaOS's local models": "Fantasi vajab SigmaOS kohalikke mudeleid",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi otsis igalt poolt, isegi diivanipatjade alt, aga ükski SigmaOS pildimudel sellel riistvaral ei tööta. Uued tulevad koos uuendustega, nii et seniks teeb lõuend lõunauinakut.",
   "about %Ln minutes left": {
     "one": "jäänud umbes %Ln minut",
     "other": "jäänud umbes %Ln minutit"

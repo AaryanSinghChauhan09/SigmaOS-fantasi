@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 sozlanmoqda…",
   "%1 is set up but not running": "%1 sozlangan, lekin ishlamayapti",
   "%1 needs the memory %2 is using": "%1 uchun %2 band qilgan xotira kerak",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi Omarchyning mahalliy modellari bilan rasm yaratadi, ular oʻrnatilmagan.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi SigmaOSning mahalliy modellari bilan rasm yaratadi, ular oʻrnatilmagan.",
   "Cancel": "Bekor qilish",
   "Generate": "Rasm yaratish",
   "Start %1": "%1 ni ishga tushirish",
@@ -121,8 +121,8 @@
   "Ready": "Tayyor",
   "Try again": "Qayta urinish",
   "Sorry, no model fits this machine yet": "Afsuski, bu kompyuterga mos model hali yoʻq",
-  "Fantasi needs Omarchy's local models": "Fantasi uchun Omarchy’ning mahalliy modellari kerak",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi hamma joyni, hatto divan yostiqlari ostini ham qidirdi, lekin Omarchy’ning birorta ham rasm modeli bu qurilmada ishlamaydi. Yangilari yangilanishlar bilan keladi, shu paytgacha kanvas biroz mudrab turadi.",
+  "Fantasi needs SigmaOS's local models": "Fantasi uchun SigmaOS’ning mahalliy modellari kerak",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi hamma joyni, hatto divan yostiqlari ostini ham qidirdi, lekin SigmaOS’ning birorta ham rasm modeli bu qurilmada ishlamaydi. Yangilari yangilanishlar bilan keladi, shu paytgacha kanvas biroz mudrab turadi.",
   "about %Ln minutes left": {
     "one": "taxminan %Ln daqiqa qoldi",
     "other": "taxminan %Ln daqiqa qoldi"

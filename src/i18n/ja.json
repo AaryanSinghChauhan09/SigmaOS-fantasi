@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 をセットアップ中…",
   "%1 is set up but not running": "%1 はセットアップ済みですが、起動していません",
   "%1 needs the memory %2 is using": "%1 には %2 が使用中のメモリが必要です",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi は Omarchy のローカルモデルで画像を作成しますが、インストールされていません。",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi は SigmaOS のローカルモデルで画像を作成しますが、インストールされていません。",
   "Cancel": "キャンセル",
   "Generate": "作成",
   "Start %1": "%1 を起動",
@@ -121,8 +121,8 @@
   "Ready": "準備完了",
   "Try again": "もう一度試す",
   "Sorry, no model fits this machine yet": "このマシンで使えるモデルはまだありません",
-  "Fantasi needs Omarchy's local models": "Fantasi には Omarchy のローカルモデルが必要です",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi はソファのクッションの下まで探しましたが、このハードウェアで動く Omarchy の画像モデルはありませんでした。新しいモデルはアップデートで届くので、それまでキャンバスはひと休みしています。",
+  "Fantasi needs SigmaOS's local models": "Fantasi には SigmaOS のローカルモデルが必要です",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi はソファのクッションの下まで探しましたが、このハードウェアで動く SigmaOS の画像モデルはありませんでした。新しいモデルはアップデートで届くので、それまでキャンバスはひと休みしています。",
   "about %Ln minutes left": {
     "other": "残り約 %Ln 分"
   }

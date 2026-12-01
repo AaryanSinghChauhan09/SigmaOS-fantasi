@@ -9,7 +9,7 @@
   "Setting up %1…": "Menyediakan %1…",
   "%1 is set up but not running": "%1 sudah disediakan tetapi tidak berjalan",
   "%1 needs the memory %2 is using": "%1 memerlukan memori yang digunakan oleh %2",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi membuat imej dengan model setempat Omarchy, yang belum dipasang.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi membuat imej dengan model setempat SigmaOS, yang belum dipasang.",
   "Cancel": "Batal",
   "Generate": "Buat imej",
   "Start %1": "Mulakan %1",
@@ -121,8 +121,8 @@
   "Ready": "Sedia",
   "Try again": "Cuba lagi",
   "Sorry, no model fits this machine yet": "Maaf, belum ada model yang sesuai untuk mesin ini",
-  "Fantasi needs Omarchy's local models": "Fantasi memerlukan model setempat Omarchy",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi sudah mencari di mana-mana, malah di bawah kusyen sofa, tetapi tiada model imej Omarchy yang berjalan pada perkakasan ini. Model baharu tiba bersama kemas kini, jadi sehingga itu kanvas sedang tidur sekejap.",
+  "Fantasi needs SigmaOS's local models": "Fantasi memerlukan model setempat SigmaOS",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi sudah mencari di mana-mana, malah di bawah kusyen sofa, tetapi tiada model imej SigmaOS yang berjalan pada perkakasan ini. Model baharu tiba bersama kemas kini, jadi sehingga itu kanvas sedang tidur sekejap.",
   "about %Ln minutes left": {
     "other": "kira-kira %Ln minit lagi"
   }

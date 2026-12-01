@@ -4,7 +4,7 @@ import QtQuick.Layouts
 import QtQuick.Shapes
 
 // Nothing to make pictures with: no image model runs on this machine, or
-// Omarchy's local models aren't installed. A canvas naps on its easel.
+// SigmaOS's local models aren't installed. A canvas naps on its easel.
 Item {
     id: root
     required property var models
@@ -124,7 +124,7 @@ Item {
             font.pixelSize: 26
             font.weight: Font.DemiBold
             color: theme.foreground
-            text: root.engine ? qsTr("Sorry, no model fits this machine yet") : qsTr("Fantasi needs Omarchy's local models")
+            text: root.engine ? qsTr("Sorry, no model fits this machine yet") : qsTr("Fantasi needs SigmaOS's local models")
         }
 
         Label {
@@ -134,8 +134,8 @@ Item {
             font.pixelSize: 15
             color: root.muted
             text: root.engine
-                  ? qsTr("Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.")
-                  : qsTr("Fantasi makes images with Omarchy's local models, which aren't installed.")
+                  ? qsTr("Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.")
+                  : qsTr("Fantasi makes images with SigmaOS's local models, which aren't installed.")
         }
 
         // The engine's own reason, for the curious.

@@ -9,7 +9,7 @@
   "Setting up %1…": "%1 அமைக்கப்படுகிறது…",
   "%1 is set up but not running": "%1 அமைக்கப்பட்டுள்ளது, ஆனால் இயங்கவில்லை",
   "%1 needs the memory %2 is using": "%2 பயன்படுத்தும் நினைவகம் %1 க்குத் தேவை",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi, Omarchy இன் உள்ளூர் மாதிரிகளைக் கொண்டு படங்களை உருவாக்குகிறது, அவை நிறுவப்படவில்லை.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi, SigmaOS இன் உள்ளூர் மாதிரிகளைக் கொண்டு படங்களை உருவாக்குகிறது, அவை நிறுவப்படவில்லை.",
   "Cancel": "ரத்துசெய்",
   "Generate": "படத்தை உருவாக்கு",
   "Start %1": "%1 ஐத் தொடங்கு",
@@ -121,8 +121,8 @@
   "Ready": "தயார்",
   "Try again": "மீண்டும் முயல்",
   "Sorry, no model fits this machine yet": "மன்னிக்கவும், இந்தக் கணினிக்குப் பொருந்தும் மாதிரி இன்னும் இல்லை",
-  "Fantasi needs Omarchy's local models": "Fantasi க்கு Omarchy இன் உள்ளூர் மாதிரிகள் தேவை",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi சோஃபா மெத்தைகளுக்கு அடியிலும் கூடத் தேடியது, ஆனால் Omarchy இன் எந்தப் பட மாதிரியும் இந்த வன்பொருளில் இயங்காது. புதியவை புதுப்பிப்புகளுடன் வரும், அதுவரை கேன்வாஸ் ஒரு குட்டித் தூக்கம் போடுகிறது.",
+  "Fantasi needs SigmaOS's local models": "Fantasi க்கு SigmaOS இன் உள்ளூர் மாதிரிகள் தேவை",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi சோஃபா மெத்தைகளுக்கு அடியிலும் கூடத் தேடியது, ஆனால் SigmaOS இன் எந்தப் பட மாதிரியும் இந்த வன்பொருளில் இயங்காது. புதியவை புதுப்பிப்புகளுடன் வரும், அதுவரை கேன்வாஸ் ஒரு குட்டித் தூக்கம் போடுகிறது.",
   "about %Ln minutes left": {
     "one": "சுமார் %Ln நிமிடம் மீதம்",
     "other": "சுமார் %Ln நிமிடங்கள் மீதம்"

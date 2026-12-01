@@ -73,7 +73,7 @@ public:
         // whichever model makes new ones.
         QString editEndpoint;
         QString editId;
-        // Who makes the model, as Omarchy names vendors: bfl, alibaba, qwen.
+        // Who makes the model, as SigmaOS names vendors: bfl, alibaba, qwen.
         QString vendor;
         // A setup in progress, from the engine's installing row; a model
         // starting reports since when and how long a start takes.
@@ -140,9 +140,9 @@ public:
     qint64 startedMs() const { return m_found.startedMs; }
     double loadSeconds() const { return m_found.loadSeconds; }
 
-    // The vendor's mark as the agents panel draws it, from Omarchy's own
+    // The vendor's mark as the agents panel draws it, from SigmaOS's own
     // set: its dark version on a light theme where there is one, the local
-    // model's for a vendor without a mark, and empty without Omarchy.
+    // model's for a vendor without a mark, and empty without SigmaOS.
     Q_INVOKABLE static QString logo(const QString &vendor, bool light);
     bool working() const { return m_process.state() != QProcess::NotRunning || !m_queue.isEmpty(); }
     QString error() const { return m_error; }

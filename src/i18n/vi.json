@@ -9,7 +9,7 @@
   "Setting up %1…": "Đang thiết lập %1…",
   "%1 is set up but not running": "%1 đã được thiết lập nhưng chưa chạy",
   "%1 needs the memory %2 is using": "%1 cần bộ nhớ mà %2 đang dùng",
-  "Fantasi makes images with Omarchy's local models, which aren't installed.": "Fantasi tạo hình ảnh bằng các mô hình cục bộ của Omarchy, nhưng chúng chưa được cài đặt.",
+  "Fantasi makes images with SigmaOS's local models, which aren't installed.": "Fantasi tạo hình ảnh bằng các mô hình cục bộ của SigmaOS, nhưng chúng chưa được cài đặt.",
   "Cancel": "Hủy",
   "Generate": "Tạo ảnh",
   "Start %1": "Khởi động %1",
@@ -121,8 +121,8 @@
   "Ready": "Sẵn sàng",
   "Try again": "Thử lại",
   "Sorry, no model fits this machine yet": "Rất tiếc, chưa có mô hình nào phù hợp với máy này",
-  "Fantasi needs Omarchy's local models": "Fantasi cần các mô hình cục bộ của Omarchy",
-  "Fantasi looked everywhere, even under the sofa cushions, but none of Omarchy's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi đã tìm khắp nơi, kể cả dưới gối sofa, nhưng không mô hình ảnh nào của Omarchy chạy được trên phần cứng này. Mô hình mới sẽ đến qua các bản cập nhật, nên trong lúc chờ, khung vẽ xin chợp mắt một lát.",
+  "Fantasi needs SigmaOS's local models": "Fantasi cần các mô hình cục bộ của SigmaOS",
+  "Fantasi looked everywhere, even under the sofa cushions, but none of SigmaOS's image models runs on this hardware. New ones arrive with updates, so the canvas is taking a nap until then.": "Fantasi đã tìm khắp nơi, kể cả dưới gối sofa, nhưng không mô hình ảnh nào của SigmaOS chạy được trên phần cứng này. Mô hình mới sẽ đến qua các bản cập nhật, nên trong lúc chờ, khung vẽ xin chợp mắt một lát.",
   "about %Ln minutes left": {
     "other": "còn khoảng %Ln phút"
   }
