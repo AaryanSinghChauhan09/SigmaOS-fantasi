@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fantasi-maintenance
-description: Maintain SigmaOS-fantasi (sigmaos): Maintain SigmaOS-fantasi implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-fantasi (sigmaos): Maintain SigmaOS-fantasi implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-fantasi Maintenance & Parity Skill
