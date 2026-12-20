@@ -1,6 +1,6 @@
 # SigmaOS-fantasi
 
-SigmaOS -fantasi component.
+> Forked from SigmaOS/fantasi (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
