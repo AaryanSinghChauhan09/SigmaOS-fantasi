@@ -1,7 +1,5 @@
 # SigmaOS-fantasi
 
-> Forked from SigmaOS/fantasi (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-fantasi` is a SigmaOS component repository. It follows the fleet-wide
