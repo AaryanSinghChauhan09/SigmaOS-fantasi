@@ -1,6 +1,6 @@
 # SigmaOS-fantasi Component Wiki
 
-SigmaOS SigmaOS-fantasi component
+Local-model image generation app for SigmaOS
 
 ## Overview
 
