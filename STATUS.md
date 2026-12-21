@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -fantasi component
+- **Description:** Local-model image generation app for SigmaOS
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `fantasi` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
