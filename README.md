@@ -1,6 +1,6 @@
 # SigmaOS-fantasi
 
-- **Description:** SigmaOS-fantasi — Creative component for SigmaOS.
+- **Description:** Local-model image generation app for SigmaOS
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
