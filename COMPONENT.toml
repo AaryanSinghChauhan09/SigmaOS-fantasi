@@ -1,6 +1,6 @@
 [component]
 name = "fantasi"
-description = "> Forked from SigmaOS/fantasi (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-fantasi — Creative component for SigmaOS."
 id = "sigmaos-fantasi"
 kind = "component"
 license = "GPL-3.0-or-later"
