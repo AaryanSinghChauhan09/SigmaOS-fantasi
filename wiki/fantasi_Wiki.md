@@ -6,7 +6,7 @@ Local-model image generation app for SigmaOS
 
 SigmaOS-fantasi is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-fantasi`
 
 **Depends on:** (none)
 
