@@ -3,6 +3,7 @@ name = "sigmaos-fantasi"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-fantasi"
 description = "Local-model image generation app for SigmaOS"
 [[bin]]
 name = "sigmaos-fantasi"
