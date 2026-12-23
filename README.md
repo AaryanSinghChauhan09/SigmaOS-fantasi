@@ -5,6 +5,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
 - **Tests:** `tests/` present
+- **Provides:** `sigmaos-fantasi`
 
 ## Quick start
 
