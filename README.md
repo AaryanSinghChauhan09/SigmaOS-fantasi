@@ -2,7 +2,7 @@
 
 - **Description:** Local-model image generation app for SigmaOS
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~56 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-fantasi`
