@@ -1,5 +1,5 @@
 [component]
-name = "fantasi"
+name = "SigmaOS-fantasi"
 description = "Local-model image generation app for SigmaOS"
 id = "sigmaos-fantasi"
 kind = "component"
